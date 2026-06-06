@@ -1,0 +1,41 @@
+
+WIFI
+red:PIN PIN
+clave:sofipe245
+
+User:eduroma
+clave:edu123
+
+
+
+
+
+##biblioteca para programar puertos de rapsberry
+sudo apt install python3-rpi.gpio  
+
+-----------------------------------------------
+
+AJUSTAR WIFI EN RASPI ###########################
+sudo nano /etc/netplan/50-cloud-init.yaml 
+sudo netplan --debug apply *depura
+sudo netplan apply *lee los cambios 
+ip a ## verificar
+hostname -I* ves ip
+------------------------------------------------
+
+CONFIGURAR SSH COMPU ##########################
+ssh <username>@<Raspberry Pi’s IP address>
+Are you sure you want to continue connecting (yes/no/[fingerprint])? /yes
+
+-----------------------------------------------
+
+PASR ARCHIVO POR SSH###########################
+*pasar archivo a la raspi
+scp <ARCHIVO> NOMBRERASPI@IP_DE_LA_RASPBERRY: [RUTA DE DIRECTORIO A MANDAR]
+
+*para mandar de las raspi a la compu: 
+scp NOMBRERASPI@IP_DE_LA_RASPBERRY: [RUTA DE DIRECTORIO A RECIBIR]
+-----------------------------------------------------------------------------
+
+
+

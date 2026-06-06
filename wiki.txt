@@ -1,0 +1,28 @@
+29/05/26
+Hora de inicio (CIII): 12:00
+Hora de finalización (CIII): 18:45
+
+-Instalacion de ubuntu server en la Raspberry Pi
+-Configuracion de red
+-Configuracion de SSH y acceso remoto
+
+01/06/26
+Hora de inicio (CIII): 14:20
+Hora de finalización (CIII): 18:00
+
+-Insertar sistema operativo definitivo en SSD
+-Codigo de prueba para leer pasos de un encoder
+
+03/06/26
+Hora de inicio (CIII): 15:00 (16:00 YO)
+Hora de finalización (CIII): 20:15
+
+- Pruebas de funcionamiento del HAT.
+- Programa de lectura de pasos y grados del encoder
+
+04/06/26
+Hora de inicio (CIII): 15:30
+Hora de finalización (CIII): 18:30
+
+- Programa de lectura de RPM de los encoders
+- Investigacion control PID
