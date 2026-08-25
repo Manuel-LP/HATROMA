@@ -54,7 +54,7 @@ try:
         
         # 3. Matemática
         rpm = (delta_pulsos / PPR) * (60.0 / dt)
-        anglecurr = (360 / PPR) * pulsos_actuales
+        anglecurr = (360.0 / PPR) * pulsos_actuales
         
         # 4. Mostramos resultados
         print(f"Posición: {pulsos_actuales} pasos | Ángulo: {anglecurr:.2f}° | Velocidad: {rpm:.2f} RPM")

@@ -58,6 +58,8 @@ def mantener_interrupcion_B():
     print(f"Posición actual: {g_step_count} pasos")
     print(f"Ángulo actual: {anglecurr:.2f} grados")
     print(f"Velocidad: {rpm:.2f} RPM")
+
+
 # Asignación de los callbacks (enlaces a las funciones de interrupción)
 canal_A.when_activated = mantener_interrupcion_A
 canal_B.when_activated = mantener_interrupcion_B

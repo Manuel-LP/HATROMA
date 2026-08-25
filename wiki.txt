@@ -26,3 +26,11 @@ Hora de finalización (CIII): 18:30
 
 - Programa de lectura de RPM de los encoders
 - Investigacion control PID
+
+18/08/26 YO
+HHora de inicio (CIII): 14:20
+Hora de finalización (CIII): 17:00
+-Implementacion de herramientas para el desarrollo de codigo en ESP32
+-Investigacion sobre puertos PCNT para la ultilizacion en encoders
+-Prototipo de codigo de lectura de datos de encoders
+-revision de viabilidad de utilizacion del HAT en ESP32 en modo de alternativa 
